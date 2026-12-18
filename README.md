@@ -23,5 +23,5 @@ I'm Hannia, an Engineering Physics senior (UNACH, expected June 2027) working ac
 ### 📫 Connect
 - LinkedIn: `linkedin.com/in/hanniajuarez` · Email: `hannjp2216@gmail.com`
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=hannjp2216&layout=compact&hide_border=true)
+<!--![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=hannjp2216&layout=compact&hide_border=true)--!>
 
